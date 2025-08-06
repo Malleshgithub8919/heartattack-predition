@@ -1,0 +1,13 @@
+prefix=D:/PROJECTS/HeartAttackPrediction/venv/Library
+exec_prefix=D:/PROJECTS/HeartAttackPrediction/venv/Library
+libdir=D:/PROJECTS/HeartAttackPrediction/venv/Library/lib
+sharedlibdir=D:/PROJECTS/HeartAttackPrediction/venv/Library/lib
+includedir=D:/PROJECTS/HeartAttackPrediction/venv/Library/include
+
+Name: zlib
+Description: zlib compression library
+Version: 1.2.13
+
+Requires:
+Libs: -L${libdir} -L${sharedlibdir} -lz
+Cflags: -I${includedir}
